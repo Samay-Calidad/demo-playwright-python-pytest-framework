@@ -1,0 +1,9 @@
+pytest
+playwright
+faker
+pytest-playwright
+pytest-json-report
+pytest-html
+pytest-xdist
+matplotlib
+jinja2
