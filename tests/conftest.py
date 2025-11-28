@@ -22,6 +22,16 @@ def page_obj(page):
 def text_box_page(page_obj):
     return TextBoxPage(page_obj)
 
+@pytest.fixture(scope="function")
+def ozar_login_page(page):
+    from pages.ozar_login_page import OzarLoginPage
+    return OzarLoginPage(page)
+
+@pytest.fixture(scope="function")
+def task_management_page(page):
+    from pages.task_management_page import TaskManagementPage
+    return TaskManagementPage(page)
+
 def pytest_sessionfinish(session, exitstatus):
     from utils.report_manager import ReportManager
     from utils.email_sender import EmailSender
